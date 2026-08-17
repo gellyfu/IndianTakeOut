@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T21:50:00Z",
+  "_captured_run_id": "r_7bbd66fac0f44ed3aeefd536582754db",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote temp.indian1 (14 rows, 6 columns).",
+    "NOTE: Wrote temp.indian2 (4 rows, 6 columns).",
+    "NOTE: Wrote temp.weather (3 rows, 7 columns).",
+    "NOTE: Table temp.finalData created.",
+    "NOTE: PROC PRINT completed: 18 observations printed, 13 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

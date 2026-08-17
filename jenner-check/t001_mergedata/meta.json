@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_mergedata",
+  "source_file": "Code/mergeData.sas",
+  "source_blob_sha": "452423fc3b70b294a927836a454d6b885f39f5cc",
+  "source_commit": "3b8817d52f138d55e8a86cda27f944921f1e0ac0",
+  "notes": "Full mergeData.sas ETL pipeline (union of two takeout-order CSVs with an Order_Number offset, CASE-based food categorization, weather join on year/month, export) preserved with unchanged PROC SQL logic; PROC IMPORT + hardcoded Windows paths replaced with inline DATALINES sampled from this repo's own Raw Data/*.csv rows since the shipped runner uploads only script source. The union's offset computation was rewritten from a duplicate-column SELECT * + explicit alias (which real SAS 9.4 tolerates with keep-first/warning semantics, but the hosted engine currently rejects as an ambiguous schema error) to an equivalent DATA-step-computed offset, preserving the same union semantics."
+}
